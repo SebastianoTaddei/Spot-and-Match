@@ -1,0 +1,7 @@
+# Files
+.DS_Store
+
+# Folders
+app/
+data/
+__pycache__/
